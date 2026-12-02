@@ -1,0 +1,216 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/DistantHorizons.toml"
+hash = "78797357cdc9947efc5f7d77ec1bfd5dd48431b1d40924ffc3eac3f28f6a14fb"
+
+[[files]]
+file = "config/global_packs.toml"
+hash = "6691349c309c94269a9c9219a6fd4a9aaa2070670f21ef880b86b533751181e6"
+
+[[files]]
+file = "config/polymer/auto-host.json"
+hash = "0d86c23d97572eb4110a0aaa8be6ad3acc3c92c20ab892392ac16133d4dfce22"
+
+[[files]]
+file = "config/polymer/resource-pack.json"
+hash = "497e12d935f0e38d089c329a4a41ba323e09fd4ddf018396f42ddfcfe4d022f9"
+
+[[files]]
+file = "config/reel_matcha.json"
+hash = "c3d449c33c972e33bc72f5d5675d096a287be9a2849bda9f12270939c00ddc1d"
+
+[[files]]
+file = "datapacks/hide-vanilla-tweaks-advancements/data/hide_vanilla_tweaks_advancements/.gitkeep"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "datapacks/hide-vanilla-tweaks-advancements/pack.mcmeta"
+hash = "10ff25b8403c9fd6fb8624ec405a799f0d368b4309c15b001e3be348637a4522"
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "086ec970616326d9cbabf8b17597483a6395e2d3ee1c2e8f374b3dd7b13831ae"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "9eaccd646891bab56c425ac4aa14c5a662da64e2239e1616db833a98e2298326"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "8cfd619edd7190fdd7f048bc7815193699d0583857f988e421b8e7816167ad25"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "91ecd94661955cc5d785c021de60311462afac1e0b827e53a7f926c1f7131f99"
+metafile = true
+
+[[files]]
+file = "mods/globalpacks.pw.toml"
+hash = "0ce66b214634ef9f9c673ceed8898cc7273475aae836e7ce696cf1b264b70f0b"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "6a9c2f3995f8bf6d9b5dc0f711f22665c3c0ad488b0f4f04cf423c6f1f305ba6"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "4d8432eed6984a86acf6c9f056755b3f9082eb8fcb5b3f37e96498e7871e40c9"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
+metafile = true
+
+[[files]]
+file = "mods/matcha-flavoured.pw.toml"
+hash = "088b5897cbd51e2a76819848a86930df96d9981018a7606af2ff11ac1e1ccd74"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+metafile = true
+
+[[files]]
+file = "mods/polymer.pw.toml"
+hash = "9c6d5c22717d2c3081c6fa2e1be814e1c79db0872529b2aad0a84d5fb4f8bbb4"
+metafile = true
+
+[[files]]
+file = "mods/reel-matcha.pw.toml"
+hash = "051c03306db947d290da5f7cb87a9b1dd1d2647bfb87559a043c5606f87f14d4"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons-polymer.pw.toml"
+hash = "cf307039679acfffa00913a320e6f0242af8620bad4e1de1374b121bc185fb64"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "03cbfc442c6005eb2593afbcf83c5b6db80465b46e37516627ea3d6734408d67"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "4749bc4f6cd6687815cea963182e76e1f7a0679d95da7eed7afcccceee620ff5"
+metafile = true
+
+[[files]]
+file = "mods/servux.pw.toml"
+hash = "01a8553390795e7b20629a9ea8fade9d01a8738efa852f00d9c5f4ba7ebe7a74"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+metafile = true
+
+[[files]]
+file = "mods/sswaystones.pw.toml"
+hash = "b49c4fe527f27c4e68921a216b6c01ca7398e0930e4c51a89eaa739fb5864760"
+metafile = true
+
+[[files]]
+file = "vanilla-tweaks/afk display v1.1.18 (MC 26.3).zip"
+hash = "2a5571359bba93cd463b8ccebd06490470ddf77618bf1643c4c23dae041052bd"
+
+[[files]]
+file = "vanilla-tweaks/anti creeper grief v1.1.18 (MC 26.3).zip"
+hash = "f2880508942f22b0daf5ada288114f5151ba729df15c6dabffa1bb01968ac5aa"
+
+[[files]]
+file = "vanilla-tweaks/anti enderman grief v1.1.18 (MC 26.3).zip"
+hash = "0cbd1bc8ec748f5ba09fd108f42b8272175e59f4504697b1f699be0f1427365f"
+
+[[files]]
+file = "vanilla-tweaks/back v1.3.18 (MC 26.3).zip"
+hash = "0d147a493541a57c84295efc083463e42c10b9909644d553c69068ecaf9a8b40"
+
+[[files]]
+file = "vanilla-tweaks/bat membranes v1.0.19 (MC 26.3).zip"
+hash = "ae3798552c0d558347cd5c206c91f649f2e421627a61171d9ff15fe3e259c26c"
+
+[[files]]
+file = "vanilla-tweaks/credits.txt"
+hash = "d627e1b20336f5b262b794208b578b23f43f1f9d6fdf278bd07f48131aa38324"
+
+[[files]]
+file = "vanilla-tweaks/ender chest always drops v1.0.10 (MC 26.3).zip"
+hash = "14afddb0f951cf6b9b9b8a5bac4b3643d0a56fb4968b8e1d00521712912a7063"
+
+[[files]]
+file = "vanilla-tweaks/fast leaf decay v2.0.23 (MC 26.3).zip"
+hash = "32781994d1f78ae7559ef21b51ae48ce894ba7b30cdda3120b5837f2a52d6fd7"
+
+[[files]]
+file = "vanilla-tweaks/glass always drops v1.0.10 (MC 26.3).zip"
+hash = "2a50806a4e4089fa013522c95b287d1dcc2d1e504c7cd92e9f1eba070fcc6965"
+
+[[files]]
+file = "vanilla-tweaks/homes v1.5.20 (MC 26.3).zip"
+hash = "fe4e694a0a289f3dfb718ceed8859fed69a21ec73b218527bbe40c5bf2ec6076"
+
+[[files]]
+file = "vanilla-tweaks/mini blocks v1.1.8 (MC 26.3).zip"
+hash = "5142c18a165f0ea066083991fcd7a61f04eaa8d379f8d003102accd7a04b790f"
+
+[[files]]
+file = "vanilla-tweaks/name colors v1.0.16 (MC 26.3).zip"
+hash = "c955c1486d2dfc759d7dfc5802795369c3226b6622e0c42fba12a148ca24cd6c"
+
+[[files]]
+file = "vanilla-tweaks/painting picker v1.1.5 (MC 26.3).zip"
+hash = "1e6da0c870399ba6969c4697da81e9078fad395d2745df3b735f8a13e3e7c574"
+
+[[files]]
+file = "vanilla-tweaks/player head drops v1.1.18 (MC 26.3).zip"
+hash = "b616fa81c642238996fef71adce2ab09df68b9a3c28980f2e978f2c6b7ac25d6"
+
+[[files]]
+file = "vanilla-tweaks/silence mobs v1.2.12 (MC 26.3).zip"
+hash = "ece6596ff48c7d16cd81b10fb65afb0f4a423344603e63f1bcdf77842bc10b8a"
+
+[[files]]
+file = "vanilla-tweaks/spawn v2.3.18 (MC 26.3).zip"
+hash = "9bbdbaf98079c68ad60a6790072d2fd6b2cbcfe016d162fa4828f5b1bac6e6fe"
+
+[[files]]
+file = "vanilla-tweaks/tpa v2.3.18 (MC 26.3).zip"
+hash = "dbc2e83c2a00fc3c01a156c8400765a66ed3674a91ee2efe74968ca45744fa0f"
+
+[[files]]
+file = "vanilla-tweaks/wood stripper v1.0.2 (MC 26.3).zip"
+hash = "9e39e885f743fd4976b67dc3ec28fd42780753c26c4c718342026fda0e465dfd"

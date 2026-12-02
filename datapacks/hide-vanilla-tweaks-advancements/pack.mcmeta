@@ -1,0 +1,21 @@
+{
+    "pack": {
+        "description": "Hides the Vanilla Tweaks advancements tab",
+        "min_format": [
+            121,
+            0
+        ],
+        "max_format": [
+            121,
+            0
+        ]
+    },
+    "filter": {
+        "block": [
+            {
+                "namespace": "vanillatweaks",
+                "path": "advancement/.*"
+            }
+        ]
+    }
+}
