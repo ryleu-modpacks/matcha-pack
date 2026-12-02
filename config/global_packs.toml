@@ -22,6 +22,6 @@ enable_additional_logging = false
 	enable_builtin = []
 
 [datapacks]
-	required = ["vanilla-tweaks", "datapacks/", "resourcepacks/", "global_packs/required_data/"]
+	required = ["vanilla-tweaks/datapacks/", "datapacks/", "global_packs/required_data/"]
 	optional = ["global_packs/optional_data/"]
 	enable_builtin = []

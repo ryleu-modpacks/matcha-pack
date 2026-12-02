@@ -6,7 +6,7 @@ hash = "78797357cdc9947efc5f7d77ec1bfd5dd48431b1d40924ffc3eac3f28f6a14fb"
 
 [[files]]
 file = "config/global_packs.toml"
-hash = "6691349c309c94269a9c9219a6fd4a9aaa2070670f21ef880b86b533751181e6"
+hash = "402c179c92d283a7b354f02941d5f1612720ca56a4105d57efff207cc5df0624"
 
 [[files]]
 file = "config/polymer/auto-host.json"
@@ -14,7 +14,7 @@ hash = "0d86c23d97572eb4110a0aaa8be6ad3acc3c92c20ab892392ac16133d4dfce22"
 
 [[files]]
 file = "config/polymer/resource-pack.json"
-hash = "497e12d935f0e38d089c329a4a41ba323e09fd4ddf018396f42ddfcfe4d022f9"
+hash = "abbc7a1773047906cf1998932fa5cb12c63de0d328a5a2c5a0a62cf335e95c42"
 
 [[files]]
 file = "config/reel_matcha.json"
@@ -54,6 +54,11 @@ hash = "8cfd619edd7190fdd7f048bc7815193699d0583857f988e421b8e7816167ad25"
 metafile = true
 
 [[files]]
+file = "mods/easy-shulker-boxes.pw.toml"
+hash = "d7430347e7f07205e58f22a5689aba739088bb69647cf2c070f40ea320eac205"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
 metafile = true
@@ -61,6 +66,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
 
 [[files]]
@@ -104,6 +114,11 @@ hash = "9c6d5c22717d2c3081c6fa2e1be814e1c79db0872529b2aad0a84d5fb4f8bbb4"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
+metafile = true
+
+[[files]]
 file = "mods/reel-matcha.pw.toml"
 hash = "051c03306db947d290da5f7cb87a9b1dd1d2647bfb87559a043c5606f87f14d4"
 metafile = true
@@ -111,16 +126,6 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
-metafile = true
-
-[[files]]
-file = "mods/serene-seasons-polymer.pw.toml"
-hash = "cf307039679acfffa00913a320e6f0242af8620bad4e1de1374b121bc185fb64"
-metafile = true
-
-[[files]]
-file = "mods/serene-seasons.pw.toml"
-hash = "03cbfc442c6005eb2593afbcf83c5b6db80465b46e37516627ea3d6734408d67"
 metafile = true
 
 [[files]]
@@ -144,73 +149,77 @@ hash = "b49c4fe527f27c4e68921a216b6c01ca7398e0930e4c51a89eaa739fb5864760"
 metafile = true
 
 [[files]]
-file = "vanilla-tweaks/afk display v1.1.18 (MC 26.3).zip"
-hash = "2a5571359bba93cd463b8ccebd06490470ddf77618bf1643c4c23dae041052bd"
-
-[[files]]
-file = "vanilla-tweaks/anti creeper grief v1.1.18 (MC 26.3).zip"
-hash = "f2880508942f22b0daf5ada288114f5151ba729df15c6dabffa1bb01968ac5aa"
-
-[[files]]
-file = "vanilla-tweaks/anti enderman grief v1.1.18 (MC 26.3).zip"
-hash = "0cbd1bc8ec748f5ba09fd108f42b8272175e59f4504697b1f699be0f1427365f"
-
-[[files]]
-file = "vanilla-tweaks/back v1.3.18 (MC 26.3).zip"
-hash = "0d147a493541a57c84295efc083463e42c10b9909644d553c69068ecaf9a8b40"
-
-[[files]]
-file = "vanilla-tweaks/bat membranes v1.0.19 (MC 26.3).zip"
-hash = "ae3798552c0d558347cd5c206c91f649f2e421627a61171d9ff15fe3e259c26c"
-
-[[files]]
 file = "vanilla-tweaks/credits.txt"
 hash = "d627e1b20336f5b262b794208b578b23f43f1f9d6fdf278bd07f48131aa38324"
 
 [[files]]
-file = "vanilla-tweaks/ender chest always drops v1.0.10 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/afk display v1.1.18 (MC 26.3).zip"
+hash = "2a5571359bba93cd463b8ccebd06490470ddf77618bf1643c4c23dae041052bd"
+
+[[files]]
+file = "vanilla-tweaks/datapacks/anti creeper grief v1.1.18 (MC 26.3).zip"
+hash = "f2880508942f22b0daf5ada288114f5151ba729df15c6dabffa1bb01968ac5aa"
+
+[[files]]
+file = "vanilla-tweaks/datapacks/anti enderman grief v1.1.18 (MC 26.3).zip"
+hash = "0cbd1bc8ec748f5ba09fd108f42b8272175e59f4504697b1f699be0f1427365f"
+
+[[files]]
+file = "vanilla-tweaks/datapacks/back v1.3.18 (MC 26.3).zip"
+hash = "0d147a493541a57c84295efc083463e42c10b9909644d553c69068ecaf9a8b40"
+
+[[files]]
+file = "vanilla-tweaks/datapacks/bat membranes v1.0.19 (MC 26.3).zip"
+hash = "ae3798552c0d558347cd5c206c91f649f2e421627a61171d9ff15fe3e259c26c"
+
+[[files]]
+file = "vanilla-tweaks/datapacks/ender chest always drops v1.0.10 (MC 26.3).zip"
 hash = "14afddb0f951cf6b9b9b8a5bac4b3643d0a56fb4968b8e1d00521712912a7063"
 
 [[files]]
-file = "vanilla-tweaks/fast leaf decay v2.0.23 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/fast leaf decay v2.0.23 (MC 26.3).zip"
 hash = "32781994d1f78ae7559ef21b51ae48ce894ba7b30cdda3120b5837f2a52d6fd7"
 
 [[files]]
-file = "vanilla-tweaks/glass always drops v1.0.10 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/glass always drops v1.0.10 (MC 26.3).zip"
 hash = "2a50806a4e4089fa013522c95b287d1dcc2d1e504c7cd92e9f1eba070fcc6965"
 
 [[files]]
-file = "vanilla-tweaks/homes v1.5.20 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/homes v1.5.20 (MC 26.3).zip"
 hash = "fe4e694a0a289f3dfb718ceed8859fed69a21ec73b218527bbe40c5bf2ec6076"
 
 [[files]]
-file = "vanilla-tweaks/mini blocks v1.1.8 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/mini blocks v1.1.8 (MC 26.3).zip"
 hash = "5142c18a165f0ea066083991fcd7a61f04eaa8d379f8d003102accd7a04b790f"
 
 [[files]]
-file = "vanilla-tweaks/name colors v1.0.16 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/name colors v1.0.16 (MC 26.3).zip"
 hash = "c955c1486d2dfc759d7dfc5802795369c3226b6622e0c42fba12a148ca24cd6c"
 
 [[files]]
-file = "vanilla-tweaks/painting picker v1.1.5 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/painting picker v1.1.5 (MC 26.3).zip"
 hash = "1e6da0c870399ba6969c4697da81e9078fad395d2745df3b735f8a13e3e7c574"
 
 [[files]]
-file = "vanilla-tweaks/player head drops v1.1.18 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/player head drops v1.1.18 (MC 26.3).zip"
 hash = "b616fa81c642238996fef71adce2ab09df68b9a3c28980f2e978f2c6b7ac25d6"
 
 [[files]]
-file = "vanilla-tweaks/silence mobs v1.2.12 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/silence mobs v1.2.12 (MC 26.3).zip"
 hash = "ece6596ff48c7d16cd81b10fb65afb0f4a423344603e63f1bcdf77842bc10b8a"
 
 [[files]]
-file = "vanilla-tweaks/spawn v2.3.18 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/spawn v2.3.18 (MC 26.3).zip"
 hash = "9bbdbaf98079c68ad60a6790072d2fd6b2cbcfe016d162fa4828f5b1bac6e6fe"
 
 [[files]]
-file = "vanilla-tweaks/tpa v2.3.18 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/tpa v2.3.18 (MC 26.3).zip"
 hash = "dbc2e83c2a00fc3c01a156c8400765a66ed3674a91ee2efe74968ca45744fa0f"
 
 [[files]]
-file = "vanilla-tweaks/wood stripper v1.0.2 (MC 26.3).zip"
+file = "vanilla-tweaks/datapacks/wood stripper v1.0.2 (MC 26.3).zip"
 hash = "9e39e885f743fd4976b67dc3ec28fd42780753c26c4c718342026fda0e465dfd"
+
+[[files]]
+file = "vanilla-tweaks/resourcepacks/vanilla-tweaks-resources.zip"
+hash = "b06f9abf798e239853e57873a4d611beae3934246119df7d547a5447455c2a6b"
