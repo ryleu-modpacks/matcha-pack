@@ -165,6 +165,10 @@ file = "vanilla-tweaks/datapacks/anti enderman grief v1.1.18 (MC 26.3).zip"
 hash = "0cbd1bc8ec748f5ba09fd108f42b8272175e59f4504697b1f699be0f1427365f"
 
 [[files]]
+file = "vanilla-tweaks/datapacks/armor statues v2.8.24 (MC 26.3).zip"
+hash = "e3e6a2428241d513868fd98c7d8c6a80a7c5186c03461ebbaf332fe3c3cf5488"
+
+[[files]]
 file = "vanilla-tweaks/datapacks/back v1.3.18 (MC 26.3).zip"
 hash = "0d147a493541a57c84295efc083463e42c10b9909644d553c69068ecaf9a8b40"
 
