@@ -139,11 +139,6 @@ hash = "01a8553390795e7b20629a9ea8fade9d01a8738efa852f00d9c5f4ba7ebe7a74"
 metafile = true
 
 [[files]]
-file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
-metafile = true
-
-[[files]]
 file = "mods/sswaystones.pw.toml"
 hash = "b49c4fe527f27c4e68921a216b6c01ca7398e0930e4c51a89eaa739fb5864760"
 metafile = true
