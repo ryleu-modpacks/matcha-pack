@@ -21,8 +21,8 @@ file = "config/reel_matcha.json"
 hash = "c3d449c33c972e33bc72f5d5675d096a287be9a2849bda9f12270939c00ddc1d"
 
 [[files]]
-file = "datapacks/hide-vanilla-tweaks-advancements/data/hide_vanilla_tweaks_advancements/.gitkeep"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+file = "datapacks/hide-vanilla-tweaks-advancements/data/hide_vanilla_tweaks_advancements/README.txt"
+hash = "7c42b4aebc5498d1efba236f0e66dfdf4d30cbfec9d3cf19a30856f2edd327ed"
 
 [[files]]
 file = "datapacks/hide-vanilla-tweaks-advancements/pack.mcmeta"
