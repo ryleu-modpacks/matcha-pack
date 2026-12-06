@@ -321,6 +321,18 @@ file = "datapacks/hide-vanilla-tweaks-advancements/pack.mcmeta"
 hash = "10ff25b8403c9fd6fb8624ec405a799f0d368b4309c15b001e3be348637a4522"
 
 [[files]]
+file = "datapacks/waystone-recipes/data/waystone_recipes/advancement/portable_waystone.json"
+hash = "6abc76136566716c58e3c935b3f313ada5d759abc218aa16b24660e61a67aff5"
+
+[[files]]
+file = "datapacks/waystone-recipes/data/waystone_recipes/advancement/waystones.json"
+hash = "ea07fab2265a0130bc821a517e56df4982126efe3b4fcde10ca530b7ed0eafff"
+
+[[files]]
+file = "datapacks/waystone-recipes/pack.mcmeta"
+hash = "fab74951dcea109dba7ac6f85d87dedc71efa6a0665318518ad865badcd7153c"
+
+[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "086ec970616326d9cbabf8b17597483a6395e2d3ee1c2e8f374b3dd7b13831ae"
 metafile = true
@@ -413,6 +425,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
+metafile = true
+
+[[files]]
+file = "mods/ranching-dispensers.pw.toml"
+hash = "940d44f0bf672855fd53160828eb8f038693100855c8b4adabfec313766cda1a"
 metafile = true
 
 [[files]]

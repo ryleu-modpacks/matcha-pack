@@ -1,0 +1,13 @@
+name = "Ranching Dispensers"
+filename = "ranchingdispensers-fabric-26.3-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "827ce32c793174cd6b119020d552d56144205b64"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9702217
+project-id = 1814643
