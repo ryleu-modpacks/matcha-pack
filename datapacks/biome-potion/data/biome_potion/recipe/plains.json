@@ -31,7 +31,20 @@
       ],
       "minecraft:item_model": "biome_potion:plains",
       "minecraft:potion_contents": {
-        "custom_color": 9551193
+        "custom_color": 9551193,
+        "custom_effects": [
+          {
+            "id": "minecraft:luck",
+            "duration": 1,
+            "show_particles": false,
+            "show_icon": false
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:potion_contents"
+        ]
       },
       "minecraft:custom_data": {
         "biome_potion": {

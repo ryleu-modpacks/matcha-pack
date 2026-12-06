@@ -38,271 +38,271 @@ hash = "eb3bdc2ca96c971d4c7caff2cbea9b2ebce053a4a6c3ad80906ed9f6b7902eb5"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/badlands.json"
-hash = "56375c8b563c9c168c075defc3903ca09d9d88ac443131d570380be2c07af0b7"
+hash = "022d8e099a3b0f6fc38ba1c3f59d84404be7dd64d3a88dc145f8a745dd04dcc1"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/bamboo_jungle.json"
-hash = "32f96ec80dafbe2058397734316623c6959aa1616c5cb7c92f2fbda4ffc6dc23"
+hash = "47267d0bb590a5f7b29609b1b971fafbccb1b7954e0f33a99a540ae2e411be8e"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/basalt_deltas.json"
-hash = "02db546507f4a1dde349aafb934cafee5bc231adbb26e067b022f3a83c4680ef"
+hash = "ea8eb2ec22c3b8b40a9c1267ee02975f0bad0f52361f02891b4e7dc7c621e23c"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/beach.json"
-hash = "aeb1f6eb1132fe7e2aca8fd362f8c34833b44d6a81dd32eabb27b6491f5526ca"
+hash = "625a5753b1d72b0563f324e34f18b8167a9142ec19c2431bbaa0f57c50ccf6fd"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/birch_forest.json"
-hash = "95b3b7738bb5eaf9b8d07d31b7cf5423480ce0950eb8ea76c3aa17e8f8bc2093"
+hash = "9c557d7cf53ae4c05ca47b2ad908daf46b68270588df94a738a7585984a65b84"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/cherry_grove.json"
-hash = "9085b779e28459f277922c3bd913122944608ae0da5a1d67db2788fdf52ed759"
+hash = "10d214c97363bb8b7b5385b2d2e83bcf081e112eae2730c9233506f9f1f6c990"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/cold_ocean.json"
-hash = "5b73839991a4dbb5c85c5517388d9c26adfc770782279277a60da27500ee3ce8"
+hash = "5e94da78ac788cfc9409bfca69c3ffe190f1fa51f5ed25fee34d33018adb8aa3"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/crimson_forest.json"
-hash = "a1ec199f274e7aef6db0dfbc293f77512dd1090a739f77f3833a43629dfbda1a"
+hash = "9884e24acfb39115ea4983a0cc658c6708ca2e300a6de1e00d84b493d0134075"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/dappled_forest.json"
-hash = "2b26b028be87c66c7e1f5bce93adabe85626cdaf18992827f4c1ba82a96563ba"
+hash = "578b801bf7767343c26d8e964c0708c11c7e619aee96459f93408b19aa661ed9"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/dark_forest.json"
-hash = "94d35aa8c9c13de1d4b2357cdbab0e66a93665e8164cf8ec36df383483a55270"
+hash = "5bb3bb7a66bdc48e6ba38f5e040bfb9d5db2f6fc8a5bfebc492c215df03defa3"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/deep_cold_ocean.json"
-hash = "c9f9d372354f33e48359ab210bbd1fbf699a6481552723bb3bb011233a8b0926"
+hash = "4dc31a6b9d9e2227d2dabfe919865837878ff53ab9e560311e09c7b518e8daa6"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/deep_dark.json"
-hash = "ac5ef52a10019ec9e3684c4d76c0ac4974d70d101c356165857841ff9172237d"
+hash = "e762c700fe254af184d71e734000f4bfe65e0782e036be4ad870ae076db708fa"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/deep_frozen_ocean.json"
-hash = "988a71730451b66530d53c3c6f3672f527213b619b677bf33e5e373721410eba"
+hash = "a6752a343ef9c36d6c0b1c2780fe75f843bde57803a01375c2e826b2a5f360cd"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/deep_lukewarm_ocean.json"
-hash = "0653a34b5b922e59d208247b97947522ddfd509fa1d18df10a33f197772f8901"
+hash = "cbd9b7fe7544972cb30dc91d5e2bbbb1aaf4eee2f22780f79d8a0867c0427541"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/deep_ocean.json"
-hash = "08d212ad3ee00750460d965c9398c51960fc5ab7c1e9877b0d8cec15fd6d7b03"
+hash = "b45642629854fcb37f76cb4e82884fbffc11acb84267dd2afc63705aff8598e2"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/desert.json"
-hash = "727ee5b9a9559571062e98462073de432180d13d75562fdaf282aadd953ba408"
+hash = "905fd612e1f4b5962cdc1a646b741c44d9dbe8647fd596fe4e805073250f7b75"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/dripstone_caves.json"
-hash = "fd87cd3dd380a3e9dde9531d32d40fb2a46912d5837372d95ee400407f9aa382"
+hash = "48b8ef583de374c99b01ddf1542468d6b52efaf251b180c66572bb1a45e7eb18"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/end_barrens.json"
-hash = "454b0cb1af0ce94167b9a690c30372f23fbfbfc3301e55e9fd923273a3e598f8"
+hash = "e38e44826c1692be042e5d01f7ca2610366cf94215921585ddafaa1d083b25e8"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/end_highlands.json"
-hash = "2228ec0e1220fadfdfb6be5578ee9fd34aa6a2da095ca5919ec80b9690b6bcba"
+hash = "958d015344a93af0f5f4d2dc29ec6ec95b7d2260a0660e3cdd4e3b2b9cf79934"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/end_midlands.json"
-hash = "fdfe2fbf3fd1a5204bf205f16f95e5185d17b474525b8e06c0e6bfedc204e732"
+hash = "e04c0da249ba259684fc2b813879f12dc76c07ad044958756dafe3708d30cb3a"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/eroded_badlands.json"
-hash = "efbbc3b4cb7128038b22d3f8956bdc2e56a0d310cabe538919f4d79e6b741388"
+hash = "5f0669049ac12982f9fe3166de9209b48a16488997fd7a3c2c6eb523304db770"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/flower_forest.json"
-hash = "3a66ba9db69b72d98b42712310678e6fdf130737585d7508fa13aeb8d8629a5c"
+hash = "cab862452ffc267312c393a6864989649281ea44b0a69cc4222cbc6519a1ea4c"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/forest.json"
-hash = "340379b70038f5bd39ced56a5881e3f88c219407ebb1b5d7e1e68c426a5db04d"
+hash = "49a09f9c20acb1b17fce69633e4b9ce523abde7b650ce5139ff262397c96bd60"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/frozen_ocean.json"
-hash = "4c080a9c5387513cd5180b026639992afd9664eab5def2b7b3a0e23a00b81865"
+hash = "748baccbd5417010780dfc118e22f5a9ceda9a798f19ab4cb8583c5d63bfbed1"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/frozen_peaks.json"
-hash = "ff3c26ccd7684df38ac682bb639bee55d8b65174a32505117a0f808f661269d9"
+hash = "e2f3a06e3827bb763ba309bdbe14ca229219af36500ad02dd9d07306a753447a"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/frozen_river.json"
-hash = "0b4a3aa149e13cdbfe3ccc4a4fc8e67557be2dd30d90b660415eb52e99c2a792"
+hash = "89f6f22d5201ff4b94b5120fe198f67522c6d088e8817e4079839c36c4a35326"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/grove.json"
-hash = "9ef0569b4fa0fcf3021d5c4476a6f5398a9fc96b20948d28c04332283afb5b43"
+hash = "4797edbdfe82f5a3eeea1b6636abf1a75dce9fd813afe40bd9fb5ba243b75308"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/ice_spikes.json"
-hash = "71270b27e4439a2cb284964e08bb69bdfb2693cdf8553e4a89858b696d97a25e"
+hash = "8e6fe4c3cfc72b758cee9c2cadd34164591df1e2aa2a72a048b9231abce16b1f"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/jagged_peaks.json"
-hash = "5aaf102ddf7ed0a91bd32f7926dd35d2928915a16ce1aec74cd82e672e1253d7"
+hash = "f984fbe3db0871ede54deb8ef411b7d2ffc372ff8202af19456a68aef8e7f312"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/jungle.json"
-hash = "c60fdab504031e7aad843795e1832c86d3edbad35b777681a30643669a024049"
+hash = "3ab95f5ff602bccfb732069835074eddfdaaed7883cdcf1dfd91876972f38dc8"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/lukewarm_ocean.json"
-hash = "600b835cef03192066847ce6ef0bcf40f28c1bd08a5578c261380105c66235f6"
+hash = "19fe7cfac5685fcb732fe0e800bb7f59460a9d349c05649ba2274f6fbccc5459"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/lush_caves.json"
-hash = "c9baf46a6f79e4618c34875724a97c3b03b4a48c1a38cb326c1d735264073638"
+hash = "e6a039f37f07ec59e3b87a02cadda3029037d3099a0ac556f340b8ded8223463"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/mangrove_swamp.json"
-hash = "cf306caed40b4f08c71a10a0efac732adf0a60186772db74de9a5e5128cd7b98"
+hash = "59f4262e183814200c1e28504e3d568723871e3cfc94fea658d010d56530503c"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/meadow.json"
-hash = "2262148903fe0e02e71c4d1e4b393e8661ff2f3c1e403b70ed5ee6912205f3dd"
+hash = "b7a66335247c5a60467d129061c1855478813990dc2d9ef1646b0dad9b950972"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/mushroom_fields.json"
-hash = "ba2d1ab2dbf7376e034167221c42241adb917431fe88e27f0967578e483d2591"
+hash = "d005dce40ccc1405411b54b40143f07a20e03a5d0594495ca118cd4b221d2ffb"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/nether_wastes.json"
-hash = "4a6f7bff7e8a85617a84a859d1f50524a3fc8aabd55f38204680e366e3dd4684"
+hash = "b84dc92b8fd022886fa33010457cf5e5d1cb052b0d82200b0f881975505f3894"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/ocean.json"
-hash = "8ec33587d53339a1a9894c6ceb3990fc391daf5b5252631eed8bda9144175e8c"
+hash = "de3efe768d0952380e6f2719a7e2eac6e2fccec8363df5dc753173cd667cf0c9"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/old_growth_birch_forest.json"
-hash = "cfdd23b2623b12f9069e3cbc3733df21164830a4f28a42df6271560852692227"
+hash = "a821b4f91d9cdcda76a52f4c6063dff91d1d2db418519b614ed4f799fdd29e3e"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/old_growth_pine_taiga.json"
-hash = "c7f8602d30b0a327a3357723a7fe8315694ab4175d6ec3c8951e319f550ca6fd"
+hash = "1e211ad19df5bca7f3f48306704f56546e5cedbb3caee56c77be3c87c54b0a7b"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/old_growth_spruce_taiga.json"
-hash = "1ab17c439724884203672c220f8789d9281bd7804646ede8459b43ded2c5ea52"
+hash = "f6e57353db698732299e36d6bb6bd4574a00957f325bbd45b4a42d54735724df"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/pale_garden.json"
-hash = "c8ac65eb8cfee066f69bd4ac09a71c2a306d38e18f4773eb358ee473e9ac785b"
+hash = "815d9541a65fb9835c7f758ecc11d6d6085e2ac1273306d9fee154a4f4bae205"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/plains.json"
-hash = "24ea56e205435ef590d8adc8667fd69bc0777bf44c33f03c39e7b78057f75efb"
+hash = "ff531cace973c4b2ea50ba0be93c60ef6ac635e9845333ef8e2f223fecff34a8"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/river.json"
-hash = "02c5a1194f41a7548be1a626269f87af1da6252189d24fdd8274515291bbb890"
+hash = "48ec326d4d07c7b64b71525bec6d9e9e970fc435bfedb84a7b2c6d58e869ece9"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/savanna.json"
-hash = "f326a653b0c30ab37267fb6400144399e530891fbc48be3c3b9351e7f2ab0e3e"
+hash = "a3321597bcca3289c915a84cfbedcd4b31377bbd1783f51aeb191b5040c1c44e"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/savanna_plateau.json"
-hash = "5c01abe3e1d7ad818824666d25799325581f7118dffc69d06bc9f4be22d5ee44"
+hash = "e1cb9bf24a32616298712a300a883a45e1319b6e8671e0e21663c0a782e4103a"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/small_end_islands.json"
-hash = "8ada6da05a3f2667fedaad1ab33c12a8f1ab69c7d0e28853e0486aa0a394144d"
+hash = "aff6237483803fa04754ffdd539bc1528242a54a260cdb0c47a7e57eca1e7ba8"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_beach.json"
-hash = "8e857aba417927b21ebd73310827d0850155d0126efcd068688c58f79d9fd8ce"
+hash = "859b609c6417d5ac8a1f56efeecb9e51ac443e255eb922224e7e2d7d0d99e5b6"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_plains.json"
-hash = "f3d25a2e7fda1283062b7b5c974d7e850f09c16cb3daa4b27d2dc763667caca6"
+hash = "f0e226a4449d032f8c09cc28cb06fabd027235b43048bce8a5b9d97ff3e96b2b"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_slopes.json"
-hash = "51acf68b3122ff6c98a6b732bc60ed7c0983d79bf8d98dd5f84cdda8e5e15512"
+hash = "9d62f5b43c275b1ddd44c5cb48af9ecbf2ec7d74edaab5a85ca99716b3747013"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_taiga.json"
-hash = "0c71db53173f1e8a8466f3c8504a2462154e32cbcee7e69ce7a39a5ded5a604e"
+hash = "836c0c4462827d70d6531cc5c50939e1da41e143e717625e9c25c2b045b85bc4"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/soul_sand_valley.json"
-hash = "2c73cd1bcdef072a5ff1b7ae70411fe112db507383aaffa4f468f3beb919c6bf"
+hash = "c28e161e132b4ef16eb1ebcf2b9545a995ccac87ee4a025c76faf447bcd5a2b3"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/sparse_jungle.json"
-hash = "d46cfd6f22ec1a7fcaf30e78bc15a78c875c487d7f4acd5e29adca8b798050be"
+hash = "5288efa108bd86c853c48493cc552b914b68e5df0392607a9640e60c4a06e1cd"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/stony_peaks.json"
-hash = "0eb223208a285c6bc3079468e2cd69cf45510da52e183324e2802836edd7f1fd"
+hash = "451c74172506e21b736662ae44ed272d101019915774153c0b356a828f01e830"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/stony_shore.json"
-hash = "467032929165b5e5ddbc4e66e81e9928c3851a9a2d1f4a1a266e5868a8a7a8ae"
+hash = "2d931af90c41985aa1c03b5ed039335b4a69779b040833bb47cbe742b6f6d902"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/sulfur_caves.json"
-hash = "960340018d84b99232c14f2b4b54c62a6d2c1e4aed96a68546c841101e0cf77c"
+hash = "99683a9f786c85aff456d09fcdc633003b3973958b9628f881408aa5c8bdc3de"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/sunflower_plains.json"
-hash = "f496a2477d9e718c044bf51adb3f398564319ba956b480db10b5278b555743c4"
+hash = "2148fd0506617b698a1a38482d8fd844f6b0c93f344ba59601721ff356227068"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/swamp.json"
-hash = "2dd6ba674244e311d6f7490b0c1ff580128514ec518b6ccf62046d2a074fe05c"
+hash = "95b6ede6f27a8abc66e277f1d256b44f7cb5121c77e905cb6410fbff09c56f65"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/taiga.json"
-hash = "be07e9a7321553ec952dd66b1d829d80a60fafd83a15036b3a47049df7564add"
+hash = "feea037d1deafbfa5c63ac01a99ac002715a10d8e32944bdc5a740c88f01d49f"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/the_end.json"
-hash = "09f3c9a4ac4fa25de683ca03043c08834c164e9ac8064ec66551ea0ac0349a87"
+hash = "173732752f9ff0b0934ec2db32087e8d59c264702d1e3f5f29eef6d7802662ad"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/the_void.json"
-hash = "3a6dd1a928128903390520ee4a2de8b627ae69b4b35283194341aed7fb7985d5"
+hash = "97dc41d6c4a0323f91c1dec8e9a6e875b4c8d7e32b3b2c364eddbbafe90bb36a"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/warm_ocean.json"
-hash = "3022d21b14c770ab9fa411998b2594a4f2e1730de72082156272041d13d260d7"
+hash = "b8a0f37c4b84dc7d8db0e45c9b54b15b32804bc318456171644d4b2f096cd32b"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/warped_forest.json"
-hash = "786efa32902053456aee357042dd8922653bd45a54e6bb013f95be8b697e5a34"
+hash = "031b45e195410c1b8f1a46908413c43ca4c7b1339da9a1461aa643cc58c86566"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_forest.json"
-hash = "9263000fb07f7ef806f5cc101ab9a12a34125d2f4fd24b3908e54540ce035312"
+hash = "5817bf347fb99c1f6542b1c0a1ce9423f9bd131cf968471470e850ccbd4e93d5"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_gravelly_hills.json"
-hash = "a179ee3c9b5533fd5b0d1f4e321cd7757524a02950f551294a0a1ebb7fc58873"
+hash = "f9a749873e7f32516d128baec1293f1d6a17f84091fc847bb022836207e5762a"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_hills.json"
-hash = "405688dabd8531c873c30082cbd43d341c87fa08df3045807e198094cf4d3576"
+hash = "e97378061b4979b2ddf67d2ee78962b312d1c49ea45d6ab83ff9e5be125af6ac"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_savanna.json"
-hash = "5245d889cb5001656624a9c85a5853fd01774bb02022e2535e3804c1117b6886"
+hash = "a11c848259c8acd906be544990f1b569af0967406b0ef3e976fa61798b9eadda"
 
 [[files]]
 file = "datapacks/biome-potion/data/biome_potion/recipe/wooded_badlands.json"
-hash = "e9b4fce412bbed5a6a8d4344f3a9e7c28200537ddfd8ff268adf76590a1ab361"
+hash = "f738b9de171968781c79343caa7eda2b77ef56c11ad2733125d00e8806042386"
 
 [[files]]
 file = "datapacks/biome-potion/data/minecraft/tags/function/tick.json"

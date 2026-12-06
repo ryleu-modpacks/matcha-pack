@@ -32,7 +32,20 @@
       ],
       "minecraft:item_model": "biome_potion:old_growth_spruce_taiga",
       "minecraft:potion_contents": {
-        "custom_color": 6191691
+        "custom_color": 6191691,
+        "custom_effects": [
+          {
+            "id": "minecraft:luck",
+            "duration": 1,
+            "show_particles": false,
+            "show_icon": false
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:potion_contents"
+        ]
       },
       "minecraft:custom_data": {
         "biome_potion": {
