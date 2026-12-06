@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "biome_potion",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:spruce_sapling",
+    "minecraft:mossy_cobblestone",
+    "minecraft:spruce_log"
+  ],
+  "result": {
+    "id": "minecraft:lingering_potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "translate": "item.biome_potion.old_growth_spruce_taiga",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.biome_potion.lore",
+          "with": [
+            {
+              "translate": "biome.minecraft.old_growth_spruce_taiga"
+            }
+          ],
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "biome_potion:old_growth_spruce_taiga",
+      "minecraft:potion_contents": {
+        "custom_color": 6191691
+      },
+      "minecraft:custom_data": {
+        "biome_potion": {
+          "biome": "minecraft:old_growth_spruce_taiga"
+        }
+      }
+    }
+  }
+}

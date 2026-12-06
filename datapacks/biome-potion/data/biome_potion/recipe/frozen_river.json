@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "biome_potion",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:clay_ball",
+    "minecraft:ice"
+  ],
+  "result": {
+    "id": "minecraft:lingering_potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "translate": "item.biome_potion.frozen_river",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.biome_potion.lore",
+          "with": [
+            {
+              "translate": "biome.minecraft.frozen_river"
+            }
+          ],
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "biome_potion:frozen_river",
+      "minecraft:potion_contents": {
+        "custom_color": 10526975
+      },
+      "minecraft:custom_data": {
+        "biome_potion": {
+          "biome": "minecraft:frozen_river"
+        }
+      }
+    }
+  }
+}

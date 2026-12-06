@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "biome_potion",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:red_sand",
+    "minecraft:orange_terracotta",
+    "minecraft:dead_bush"
+  ],
+  "result": {
+    "id": "minecraft:lingering_potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "translate": "item.biome_potion.eroded_badlands",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.biome_potion.lore",
+          "with": [
+            {
+              "translate": "biome.minecraft.eroded_badlands"
+            }
+          ],
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "biome_potion:eroded_badlands",
+      "minecraft:potion_contents": {
+        "custom_color": 16739645
+      },
+      "minecraft:custom_data": {
+        "biome_potion": {
+          "biome": "minecraft:eroded_badlands"
+        }
+      }
+    }
+  }
+}

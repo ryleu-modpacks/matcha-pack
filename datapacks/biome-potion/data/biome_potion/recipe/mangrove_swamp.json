@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "biome_potion",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:mangrove_propagule",
+    "minecraft:mud"
+  ],
+  "result": {
+    "id": "minecraft:lingering_potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "translate": "item.biome_potion.mangrove_swamp",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.biome_potion.lore",
+          "with": [
+            {
+              "translate": "biome.minecraft.mangrove_swamp"
+            }
+          ],
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "biome_potion:mangrove_swamp",
+      "minecraft:potion_contents": {
+        "custom_color": 9285927
+      },
+      "minecraft:custom_data": {
+        "biome_potion": {
+          "biome": "minecraft:mangrove_swamp"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "biome_potion",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:kelp",
+    "minecraft:cod",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "minecraft:lingering_potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "translate": "item.biome_potion.deep_ocean",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.biome_potion.lore",
+          "with": [
+            {
+              "translate": "biome.minecraft.deep_ocean"
+            }
+          ],
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "biome_potion:deep_ocean",
+      "minecraft:potion_contents": {
+        "custom_color": 1323903
+      },
+      "minecraft:custom_data": {
+        "biome_potion": {
+          "biome": "minecraft:deep_ocean"
+        }
+      }
+    }
+  }
+}

@@ -21,6 +21,298 @@ file = "config/reel_matcha.json"
 hash = "c3d449c33c972e33bc72f5d5675d096a287be9a2849bda9f12270939c00ddc1d"
 
 [[files]]
+file = "datapacks/biome-potion/data/biome_potion/advancement/recipes.json"
+hash = "4ccfd01ca65aa9ad32a7efbe955609fad29b3e87c74536e04b56c511c8451389"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/function/fill.mcfunction"
+hash = "a5adca90b5bb4f9d723396a587b714282d219f95b46ab6ef9949cf694d158d21"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/function/land.mcfunction"
+hash = "626ddb8bce672f6960d2c319475e040e06f14065878402df573222fc9443e6ae"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/function/tick.mcfunction"
+hash = "eb3bdc2ca96c971d4c7caff2cbea9b2ebce053a4a6c3ad80906ed9f6b7902eb5"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/badlands.json"
+hash = "56375c8b563c9c168c075defc3903ca09d9d88ac443131d570380be2c07af0b7"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/bamboo_jungle.json"
+hash = "32f96ec80dafbe2058397734316623c6959aa1616c5cb7c92f2fbda4ffc6dc23"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/basalt_deltas.json"
+hash = "02db546507f4a1dde349aafb934cafee5bc231adbb26e067b022f3a83c4680ef"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/beach.json"
+hash = "aeb1f6eb1132fe7e2aca8fd362f8c34833b44d6a81dd32eabb27b6491f5526ca"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/birch_forest.json"
+hash = "95b3b7738bb5eaf9b8d07d31b7cf5423480ce0950eb8ea76c3aa17e8f8bc2093"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/cherry_grove.json"
+hash = "9085b779e28459f277922c3bd913122944608ae0da5a1d67db2788fdf52ed759"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/cold_ocean.json"
+hash = "5b73839991a4dbb5c85c5517388d9c26adfc770782279277a60da27500ee3ce8"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/crimson_forest.json"
+hash = "a1ec199f274e7aef6db0dfbc293f77512dd1090a739f77f3833a43629dfbda1a"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/dappled_forest.json"
+hash = "2b26b028be87c66c7e1f5bce93adabe85626cdaf18992827f4c1ba82a96563ba"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/dark_forest.json"
+hash = "94d35aa8c9c13de1d4b2357cdbab0e66a93665e8164cf8ec36df383483a55270"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/deep_cold_ocean.json"
+hash = "c9f9d372354f33e48359ab210bbd1fbf699a6481552723bb3bb011233a8b0926"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/deep_dark.json"
+hash = "ac5ef52a10019ec9e3684c4d76c0ac4974d70d101c356165857841ff9172237d"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/deep_frozen_ocean.json"
+hash = "988a71730451b66530d53c3c6f3672f527213b619b677bf33e5e373721410eba"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/deep_lukewarm_ocean.json"
+hash = "0653a34b5b922e59d208247b97947522ddfd509fa1d18df10a33f197772f8901"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/deep_ocean.json"
+hash = "08d212ad3ee00750460d965c9398c51960fc5ab7c1e9877b0d8cec15fd6d7b03"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/desert.json"
+hash = "727ee5b9a9559571062e98462073de432180d13d75562fdaf282aadd953ba408"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/dripstone_caves.json"
+hash = "fd87cd3dd380a3e9dde9531d32d40fb2a46912d5837372d95ee400407f9aa382"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/end_barrens.json"
+hash = "454b0cb1af0ce94167b9a690c30372f23fbfbfc3301e55e9fd923273a3e598f8"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/end_highlands.json"
+hash = "2228ec0e1220fadfdfb6be5578ee9fd34aa6a2da095ca5919ec80b9690b6bcba"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/end_midlands.json"
+hash = "fdfe2fbf3fd1a5204bf205f16f95e5185d17b474525b8e06c0e6bfedc204e732"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/eroded_badlands.json"
+hash = "efbbc3b4cb7128038b22d3f8956bdc2e56a0d310cabe538919f4d79e6b741388"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/flower_forest.json"
+hash = "3a66ba9db69b72d98b42712310678e6fdf130737585d7508fa13aeb8d8629a5c"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/forest.json"
+hash = "340379b70038f5bd39ced56a5881e3f88c219407ebb1b5d7e1e68c426a5db04d"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/frozen_ocean.json"
+hash = "4c080a9c5387513cd5180b026639992afd9664eab5def2b7b3a0e23a00b81865"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/frozen_peaks.json"
+hash = "ff3c26ccd7684df38ac682bb639bee55d8b65174a32505117a0f808f661269d9"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/frozen_river.json"
+hash = "0b4a3aa149e13cdbfe3ccc4a4fc8e67557be2dd30d90b660415eb52e99c2a792"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/grove.json"
+hash = "9ef0569b4fa0fcf3021d5c4476a6f5398a9fc96b20948d28c04332283afb5b43"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/ice_spikes.json"
+hash = "71270b27e4439a2cb284964e08bb69bdfb2693cdf8553e4a89858b696d97a25e"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/jagged_peaks.json"
+hash = "5aaf102ddf7ed0a91bd32f7926dd35d2928915a16ce1aec74cd82e672e1253d7"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/jungle.json"
+hash = "c60fdab504031e7aad843795e1832c86d3edbad35b777681a30643669a024049"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/lukewarm_ocean.json"
+hash = "600b835cef03192066847ce6ef0bcf40f28c1bd08a5578c261380105c66235f6"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/lush_caves.json"
+hash = "c9baf46a6f79e4618c34875724a97c3b03b4a48c1a38cb326c1d735264073638"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/mangrove_swamp.json"
+hash = "cf306caed40b4f08c71a10a0efac732adf0a60186772db74de9a5e5128cd7b98"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/meadow.json"
+hash = "2262148903fe0e02e71c4d1e4b393e8661ff2f3c1e403b70ed5ee6912205f3dd"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/mushroom_fields.json"
+hash = "ba2d1ab2dbf7376e034167221c42241adb917431fe88e27f0967578e483d2591"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/nether_wastes.json"
+hash = "4a6f7bff7e8a85617a84a859d1f50524a3fc8aabd55f38204680e366e3dd4684"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/ocean.json"
+hash = "8ec33587d53339a1a9894c6ceb3990fc391daf5b5252631eed8bda9144175e8c"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/old_growth_birch_forest.json"
+hash = "cfdd23b2623b12f9069e3cbc3733df21164830a4f28a42df6271560852692227"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/old_growth_pine_taiga.json"
+hash = "c7f8602d30b0a327a3357723a7fe8315694ab4175d6ec3c8951e319f550ca6fd"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/old_growth_spruce_taiga.json"
+hash = "1ab17c439724884203672c220f8789d9281bd7804646ede8459b43ded2c5ea52"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/pale_garden.json"
+hash = "c8ac65eb8cfee066f69bd4ac09a71c2a306d38e18f4773eb358ee473e9ac785b"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/plains.json"
+hash = "24ea56e205435ef590d8adc8667fd69bc0777bf44c33f03c39e7b78057f75efb"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/river.json"
+hash = "02c5a1194f41a7548be1a626269f87af1da6252189d24fdd8274515291bbb890"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/savanna.json"
+hash = "f326a653b0c30ab37267fb6400144399e530891fbc48be3c3b9351e7f2ab0e3e"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/savanna_plateau.json"
+hash = "5c01abe3e1d7ad818824666d25799325581f7118dffc69d06bc9f4be22d5ee44"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/small_end_islands.json"
+hash = "8ada6da05a3f2667fedaad1ab33c12a8f1ab69c7d0e28853e0486aa0a394144d"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_beach.json"
+hash = "8e857aba417927b21ebd73310827d0850155d0126efcd068688c58f79d9fd8ce"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_plains.json"
+hash = "f3d25a2e7fda1283062b7b5c974d7e850f09c16cb3daa4b27d2dc763667caca6"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_slopes.json"
+hash = "51acf68b3122ff6c98a6b732bc60ed7c0983d79bf8d98dd5f84cdda8e5e15512"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/snowy_taiga.json"
+hash = "0c71db53173f1e8a8466f3c8504a2462154e32cbcee7e69ce7a39a5ded5a604e"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/soul_sand_valley.json"
+hash = "2c73cd1bcdef072a5ff1b7ae70411fe112db507383aaffa4f468f3beb919c6bf"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/sparse_jungle.json"
+hash = "d46cfd6f22ec1a7fcaf30e78bc15a78c875c487d7f4acd5e29adca8b798050be"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/stony_peaks.json"
+hash = "0eb223208a285c6bc3079468e2cd69cf45510da52e183324e2802836edd7f1fd"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/stony_shore.json"
+hash = "467032929165b5e5ddbc4e66e81e9928c3851a9a2d1f4a1a266e5868a8a7a8ae"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/sulfur_caves.json"
+hash = "960340018d84b99232c14f2b4b54c62a6d2c1e4aed96a68546c841101e0cf77c"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/sunflower_plains.json"
+hash = "f496a2477d9e718c044bf51adb3f398564319ba956b480db10b5278b555743c4"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/swamp.json"
+hash = "2dd6ba674244e311d6f7490b0c1ff580128514ec518b6ccf62046d2a074fe05c"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/taiga.json"
+hash = "be07e9a7321553ec952dd66b1d829d80a60fafd83a15036b3a47049df7564add"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/the_end.json"
+hash = "09f3c9a4ac4fa25de683ca03043c08834c164e9ac8064ec66551ea0ac0349a87"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/the_void.json"
+hash = "3a6dd1a928128903390520ee4a2de8b627ae69b4b35283194341aed7fb7985d5"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/warm_ocean.json"
+hash = "3022d21b14c770ab9fa411998b2594a4f2e1730de72082156272041d13d260d7"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/warped_forest.json"
+hash = "786efa32902053456aee357042dd8922653bd45a54e6bb013f95be8b697e5a34"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_forest.json"
+hash = "9263000fb07f7ef806f5cc101ab9a12a34125d2f4fd24b3908e54540ce035312"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_gravelly_hills.json"
+hash = "a179ee3c9b5533fd5b0d1f4e321cd7757524a02950f551294a0a1ebb7fc58873"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_hills.json"
+hash = "405688dabd8531c873c30082cbd43d341c87fa08df3045807e198094cf4d3576"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/windswept_savanna.json"
+hash = "5245d889cb5001656624a9c85a5853fd01774bb02022e2535e3804c1117b6886"
+
+[[files]]
+file = "datapacks/biome-potion/data/biome_potion/recipe/wooded_badlands.json"
+hash = "e9b4fce412bbed5a6a8d4344f3a9e7c28200537ddfd8ff268adf76590a1ab361"
+
+[[files]]
+file = "datapacks/biome-potion/data/minecraft/tags/function/tick.json"
+hash = "844a54de33e83d0003c62e93f18aac7179398d1477767eb8fb21223124f75a79"
+
+[[files]]
+file = "datapacks/biome-potion/pack.mcmeta"
+hash = "b8860dcdb05e666a8378e91ed1c757f837af1f62e2032a3e61539dba67c54fe3"
+
+[[files]]
 file = "datapacks/hide-vanilla-tweaks-advancements/data/hide_vanilla_tweaks_advancements/README.txt"
 hash = "7c42b4aebc5498d1efba236f0e66dfdf4d30cbfec9d3cf19a30856f2edd327ed"
 
@@ -147,6 +439,551 @@ metafile = true
 file = "mods/sswaystones.pw.toml"
 hash = "b49c4fe527f27c4e68921a216b6c01ca7398e0930e4c51a89eaa739fb5864760"
 metafile = true
+
+[[files]]
+file = "mods/vivecraft.pw.toml"
+hash = "3ad2176ca7fe91eafd09e04eb5564c9b2c8a8b8f7576256e658b4d6e8b2d6434"
+metafile = true
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/badlands.json"
+hash = "bfd6064396767ddba07b8d872ca7ff4adbe32fa0679afb0a8daf177e21cf8f99"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/bamboo_jungle.json"
+hash = "3453fb7f29470cce2f53130b5585a431fab09b93bce8fea4746cbbc12e369233"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/basalt_deltas.json"
+hash = "3071ff5c64bbcedbedb8257de73837a7bfe41522364a90edd4bdb73b28dd5794"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/beach.json"
+hash = "24f2d6bf5c44015e755c5a15e86f9d03f9bc2d7d7bce1bd903e2a46fe3247937"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/birch_forest.json"
+hash = "00d0a7601e6b275436473bf0d89b68244654b51e43439c30d61d04d17ccb2777"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/cherry_grove.json"
+hash = "0d3f099b528a3005c0fe157724186cea8fc170ea3c5b06dc06dbb05cea5b99c7"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/cold_ocean.json"
+hash = "acadb6ad012d03b5a4cc1987c77b1e8e3dc4af75e2cd9c939b86a21a60a65008"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/crimson_forest.json"
+hash = "737ba740791730af52ab174b261196ff55b48a7b4afcf5a4828f320912bd7bc0"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/dappled_forest.json"
+hash = "a51362c8fa85b8a9d4682b8fd94001c497d5231bb5397da643d9e5d9ba098ae5"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/dark_forest.json"
+hash = "55c7afa508e3b476b19b03a9d499400f3b7b920d15655c5dd834ff38b25a3efc"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/deep_cold_ocean.json"
+hash = "85377b5284fb392af11f85f56bfb2a070150124d120f3cd16cf993ed7a42f283"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/deep_dark.json"
+hash = "07d3f80fd9a2caf312339f39b76531c3eca1491addd46e37ea8d877dfcdb5348"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/deep_frozen_ocean.json"
+hash = "904deb5337499f4545f699b9cfba695b6b0de836a5e86490e8262aaa8a225004"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/deep_lukewarm_ocean.json"
+hash = "d30631b0427da8c1d6f8192efac968e3f172aa54aed82010a16b92a120fce949"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/deep_ocean.json"
+hash = "d9885894a53d016586127ca52bc7520e4e2184417f8a0e948c27d748dafd7e4c"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/desert.json"
+hash = "ba3f984f0558465368aae1a468fabf65a6a4198daa476c917a58fff96e7e43b1"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/dripstone_caves.json"
+hash = "653f13dacb5f8ae9ff3b0dcbe64ce558c6be8801137f3c9946c2879a4e1eadf9"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/end_barrens.json"
+hash = "19f9abaee95467a96c055614bedd8027ab997b6503dd5595033baf13ac9bb49d"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/end_highlands.json"
+hash = "806e9b589a06a09f39806cb96777e71d1ef33f367a8a319652d08826020b6586"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/end_midlands.json"
+hash = "1f3f6c50659a64c89eaad241e8ce7a840d69faa14ca08b45338143491785311c"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/eroded_badlands.json"
+hash = "c25f44683ac1816bf5db6eca623300b34776e206e6bdc2bfdc3393e7a5e39a92"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/flower_forest.json"
+hash = "9268a17c7aa405994f77c01ff50a8d431f1b048e8d5559cfb2a6c36d404f3120"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/forest.json"
+hash = "66b32087838f60bf8603a37ad204afdc96081e519d32df0bde1a3c52175707e1"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/frozen_ocean.json"
+hash = "e890e2532e7c01df374b9a1593ee146d40cd9354b9e080506631e5829f5a741a"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/frozen_peaks.json"
+hash = "d01089675b5ee2cf13c8f429856181b4199b801fc3466bb45882f7e8347a85f0"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/frozen_river.json"
+hash = "f0e643dbcd138f15245cb9025f6a0d97821e72174e113f28a274e7c944ee38b3"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/grove.json"
+hash = "3461b51773241ea845fa0df9ac5a45b980bcb8e1efba8d1e8dbd0f818a5900ac"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/ice_spikes.json"
+hash = "97ce570f9959baa859f85a6873e9309d79fe134dae873752a4f827f02d382f30"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/jagged_peaks.json"
+hash = "a5fb94b86d61a8caa19f7a3a843e56d93ee7a6e6a4d5f421566c2aae0b1b4116"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/jungle.json"
+hash = "a2d5e079ec00f22cac1e9b3b0a90c00ef6b3900401a905af6d6eaa2e5cac5230"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/lukewarm_ocean.json"
+hash = "527f5bf5fa3e69bb05335ff248df13eee1b026773d421e4e8ab9c637eacad224"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/lush_caves.json"
+hash = "c4c4b4fe009da273a4824d148571c3427e3937336d62ea169c025fef50998d73"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/mangrove_swamp.json"
+hash = "b33b7b5e76da08382c6b3d6fa0987dff57863a0ed6257c1691ed2158598d168e"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/meadow.json"
+hash = "8e4cf062fc9453fec58ec0e0806b4bbdeb173018c0a87ca9a5baf4bc3fb1c994"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/mushroom_fields.json"
+hash = "f2f60565e45bf4cc651b99634ead4830fd11e713c6432739aaceaaba5fe68db2"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/nether_wastes.json"
+hash = "90d3bdff391ec23ae995a62d78d17d7b679450ff9bb06ce9af1b52965af21c33"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/ocean.json"
+hash = "ecb5e03b1e3547f3f1d4489976ca5aa3b52dddd289afe8da0d679d36ebb9aaa7"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/old_growth_birch_forest.json"
+hash = "6fac6cfcbb28abe4052454e94b9e322253d592de440edf937de373f438c18c5c"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/old_growth_pine_taiga.json"
+hash = "04dec93add942ca3fb95f8c0ba2673e6d90fdd4441c9c6507b92de6aa24a61ef"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/old_growth_spruce_taiga.json"
+hash = "5121df0b89f942eae5b4028002031e10b046e588141d6049e7443698fe7117eb"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/pale_garden.json"
+hash = "d02114cb50501328ab51fec72b178a44867ad5e1dcd0489bacd1b6720b29f589"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/plains.json"
+hash = "1125430a455e255083929a66ff55226bef81423c2dca69435ef95e4d89aa7453"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/river.json"
+hash = "ef072c4b52f721848437e64280d09fc96e08bc3361ff165405eac06b0919487a"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/savanna.json"
+hash = "334d8295e7918e375a408eedc3390e88ceb425b816daa5aae8598677a3d0c07a"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/savanna_plateau.json"
+hash = "d66d8f8b4d741c368b46d9013345e73d9191b5319b4b5f5fb93298cb34eb6f8b"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/small_end_islands.json"
+hash = "653e50695adbcaa5720d8248120b6fde9292258ddea3384e893f64027550bb76"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/snowy_beach.json"
+hash = "1e64b890fd13476f8f1a614c097002d907b175c8de20a239730e09c5e115f806"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/snowy_plains.json"
+hash = "3b387cc25e6e0b8cdd38396aa95583bd6e14a2acf1660c7e71c1feace9bd0f63"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/snowy_slopes.json"
+hash = "71fc243edc9c4d2b5bb3a953be7c965f8804534d5b788498bb107ad33e03ce73"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/snowy_taiga.json"
+hash = "4012db06616fbd040454f483e4275e7751d73847d2c4b185767fb464040d735c"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/soul_sand_valley.json"
+hash = "49a46a271b97eb167b7761527c168c4949c9f982a59d9ef50f6fbd4c88583492"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/sparse_jungle.json"
+hash = "2b9418289cb89bdc53b40949682a2ed0a7e0e7a0f518f7f28abaf5c573c1353c"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/stony_peaks.json"
+hash = "fdb72648a2646ce1d32caf9c1e3fdf6944d5c242c66285cf6d09adf3e76473b4"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/stony_shore.json"
+hash = "0d06c151de83544ac5ee55c0c8513bb1ff799d4a0d8a214031d48df666ef34db"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/sulfur_caves.json"
+hash = "9367d2abef5ce3e1240338c6a2e2886bd9bd0a613d92944da733a2c858740f79"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/sunflower_plains.json"
+hash = "15a60ebf46775efa52ac33636978d3d758468e5f1d1bb29f7e0a6ac535dee27b"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/swamp.json"
+hash = "d355d68d6999b92dfa394534d13b6028f92b656ca055de02961fbf192aa99cf3"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/taiga.json"
+hash = "db4833769dac3c11c720f35689ef1881364a601a7a20418dcd91f518a306e791"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/the_end.json"
+hash = "60d899135ed96d51452bae31168e156e554902d854d9dfa388893e6c9b989eff"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/the_void.json"
+hash = "465081e22bd7f11c209b445aabd9869b8cf40c2bb0caab78d4d67c1ed0bfb636"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/warm_ocean.json"
+hash = "fa8a7c4b72c81474578e4c51ecf48f2b8da9c0f6c52454ee734e10825b1f4e17"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/warped_forest.json"
+hash = "1c360e51196ac0e127d1cfa981a2059f4b9bc29a296cbe214c42d6c13a3ca55b"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/windswept_forest.json"
+hash = "56f7f2136efe4cc8f93bfaf0e71f87c9eb60121977ab7c97274a1ac46b6f9a2b"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/windswept_gravelly_hills.json"
+hash = "8c8963b9b6e59da0756289cb509fe8130cf35de76f152138ec202cc93ab85678"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/windswept_hills.json"
+hash = "648b5c7a7fd84bdf51611783b28195f7ac2e006d67910fce20a605deb8c68a3f"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/windswept_savanna.json"
+hash = "10401aa40f5015fe5f4330c00d97393c0e35948c4e5ff826ff0cc9f2fa91975d"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/items/wooded_badlands.json"
+hash = "e85c7d1fd22b06159f6c04cc355431ed46af7567dd6c7eb92fbb4a69102e07ce"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/lang/en_us.json"
+hash = "f9cce9918a756cce06de5a2f1717bfe3d2f393277a458bf8d3d1f321fe92ef43"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/badlands.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/bamboo_jungle.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/basalt_deltas.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/beach.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/birch_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/cherry_grove.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/cold_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/crimson_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/dappled_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/dark_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/deep_cold_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/deep_dark.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/deep_frozen_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/deep_lukewarm_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/deep_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/desert.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/dripstone_caves.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/end_barrens.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/end_highlands.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/end_midlands.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/eroded_badlands.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/flower_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/frozen_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/frozen_peaks.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/frozen_river.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/grove.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/ice_spikes.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/jagged_peaks.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/jungle.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/lukewarm_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/lush_caves.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/mangrove_swamp.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/meadow.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/mushroom_fields.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/nether_wastes.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/old_growth_birch_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/old_growth_pine_taiga.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/old_growth_spruce_taiga.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/pale_garden.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/plains.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/river.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/savanna.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/savanna_plateau.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/small_end_islands.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/snowy_beach.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/snowy_plains.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/snowy_slopes.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/snowy_taiga.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/soul_sand_valley.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/sparse_jungle.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/stony_peaks.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/stony_shore.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/sulfur_caves.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/sunflower_plains.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/swamp.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/taiga.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/the_end.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/the_void.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/warm_ocean.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/warped_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/windswept_forest.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/windswept_gravelly_hills.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/windswept_hills.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/windswept_savanna.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
+
+[[files]]
+file = "polymer/override_assets/assets/biome_potion/models/item/wooded_badlands.json"
+hash = "8b2fd3b5353984d146bcfc7d12f9ec2520d34f264625508c99dc4d77d3e13089"
 
 [[files]]
 file = "vanilla-tweaks/credits.txt"

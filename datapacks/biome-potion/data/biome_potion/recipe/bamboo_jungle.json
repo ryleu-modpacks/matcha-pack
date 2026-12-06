@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "biome_potion",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:jungle_sapling",
+    "minecraft:bamboo"
+  ],
+  "result": {
+    "id": "minecraft:lingering_potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "translate": "item.biome_potion.bamboo_jungle",
+        "italic": false,
+        "color": "aqua"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.biome_potion.lore",
+          "with": [
+            {
+              "translate": "biome.minecraft.bamboo_jungle"
+            }
+          ],
+          "italic": false,
+          "color": "gray"
+        }
+      ],
+      "minecraft:item_model": "biome_potion:bamboo_jungle",
+      "minecraft:potion_contents": {
+        "custom_color": 8111640
+      },
+      "minecraft:custom_data": {
+        "biome_potion": {
+          "biome": "minecraft:bamboo_jungle"
+        }
+      }
+    }
+  }
+}

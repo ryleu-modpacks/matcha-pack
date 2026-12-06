@@ -1,0 +1,85 @@
+{
+  "criteria": {
+    "has_glowstone_dust": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:glowstone_dust"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "biome_potion:plains",
+      "biome_potion:sunflower_plains",
+      "biome_potion:meadow",
+      "biome_potion:forest",
+      "biome_potion:flower_forest",
+      "biome_potion:birch_forest",
+      "biome_potion:old_growth_birch_forest",
+      "biome_potion:dark_forest",
+      "biome_potion:dappled_forest",
+      "biome_potion:pale_garden",
+      "biome_potion:cherry_grove",
+      "biome_potion:swamp",
+      "biome_potion:mangrove_swamp",
+      "biome_potion:mushroom_fields",
+      "biome_potion:taiga",
+      "biome_potion:old_growth_pine_taiga",
+      "biome_potion:old_growth_spruce_taiga",
+      "biome_potion:windswept_hills",
+      "biome_potion:windswept_gravelly_hills",
+      "biome_potion:windswept_forest",
+      "biome_potion:stony_peaks",
+      "biome_potion:stony_shore",
+      "biome_potion:desert",
+      "biome_potion:savanna",
+      "biome_potion:savanna_plateau",
+      "biome_potion:windswept_savanna",
+      "biome_potion:jungle",
+      "biome_potion:sparse_jungle",
+      "biome_potion:bamboo_jungle",
+      "biome_potion:badlands",
+      "biome_potion:wooded_badlands",
+      "biome_potion:eroded_badlands",
+      "biome_potion:snowy_plains",
+      "biome_potion:ice_spikes",
+      "biome_potion:snowy_taiga",
+      "biome_potion:snowy_beach",
+      "biome_potion:grove",
+      "biome_potion:snowy_slopes",
+      "biome_potion:jagged_peaks",
+      "biome_potion:frozen_peaks",
+      "biome_potion:beach",
+      "biome_potion:river",
+      "biome_potion:frozen_river",
+      "biome_potion:ocean",
+      "biome_potion:deep_ocean",
+      "biome_potion:cold_ocean",
+      "biome_potion:deep_cold_ocean",
+      "biome_potion:frozen_ocean",
+      "biome_potion:deep_frozen_ocean",
+      "biome_potion:lukewarm_ocean",
+      "biome_potion:deep_lukewarm_ocean",
+      "biome_potion:warm_ocean",
+      "biome_potion:dripstone_caves",
+      "biome_potion:lush_caves",
+      "biome_potion:deep_dark",
+      "biome_potion:sulfur_caves",
+      "biome_potion:the_void",
+      "biome_potion:nether_wastes",
+      "biome_potion:crimson_forest",
+      "biome_potion:warped_forest",
+      "biome_potion:soul_sand_valley",
+      "biome_potion:basalt_deltas",
+      "biome_potion:the_end",
+      "biome_potion:end_highlands",
+      "biome_potion:end_midlands",
+      "biome_potion:end_barrens",
+      "biome_potion:small_end_islands"
+    ]
+  }
+}
