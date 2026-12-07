@@ -368,6 +368,11 @@ hash = "d7430347e7f07205e58f22a5689aba739088bb69647cf2c070f40ea320eac205"
 metafile = true
 
 [[files]]
+file = "mods/eviction-notice.pw.toml"
+hash = "437baa05c9912aed8a73e6cadf741807865c425af1824d59badd27936588881d"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
 metafile = true
