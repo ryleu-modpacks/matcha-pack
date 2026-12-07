@@ -433,6 +433,10 @@ hash = "940d44f0bf672855fd53160828eb8f038693100855c8b4adabfec313766cda1a"
 metafile = true
 
 [[files]]
+file = "mods/recipebook-stackfix-1.0.0.jar"
+hash = "94e2d8191270703c4dd12041f1ce5f36a73e258785875e1bbd83c41f84c2c7ed"
+
+[[files]]
 file = "mods/reel-matcha.pw.toml"
 hash = "051c03306db947d290da5f7cb87a9b1dd1d2647bfb87559a043c5606f87f14d4"
 metafile = true
