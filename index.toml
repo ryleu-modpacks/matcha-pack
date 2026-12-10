@@ -5,10 +5,6 @@ file = "config/DistantHorizons.toml"
 hash = "78797357cdc9947efc5f7d77ec1bfd5dd48431b1d40924ffc3eac3f28f6a14fb"
 
 [[files]]
-file = "config/amcdb.properties"
-hash = "ecee77a6e412b613b53058274cec6f16436372df171bc46de08019ab0e6d271b"
-
-[[files]]
 file = "config/global_packs.toml"
 hash = "58cde4d112f9dd1ff41ee92cff3939c2e91d164b470016d1cb0bd0e563186807"
 
