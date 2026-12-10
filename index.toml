@@ -5,6 +5,10 @@ file = "config/DistantHorizons.toml"
 hash = "78797357cdc9947efc5f7d77ec1bfd5dd48431b1d40924ffc3eac3f28f6a14fb"
 
 [[files]]
+file = "config/amcdb.properties"
+hash = "ecee77a6e412b613b53058274cec6f16436372df171bc46de08019ab0e6d271b"
+
+[[files]]
 file = "config/global_packs.toml"
 hash = "58cde4d112f9dd1ff41ee92cff3939c2e91d164b470016d1cb0bd0e563186807"
 
@@ -335,6 +339,11 @@ hash = "fab74951dcea109dba7ac6f85d87dedc71efa6a0665318518ad865badcd7153c"
 [[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "086ec970616326d9cbabf8b17597483a6395e2d3ee1c2e8f374b3dd7b13831ae"
+metafile = true
+
+[[files]]
+file = "mods/amcdb.pw.toml"
+hash = "d788b6e1edb2f665ac62737521d7c5592a02a9c0ee8a9959682e7d96aa588ddf"
 metafile = true
 
 [[files]]
